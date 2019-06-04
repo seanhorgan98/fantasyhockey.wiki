@@ -26,3 +26,17 @@ _Each team has individual data stored_
 
 _Next layer is list of gameweeks_
 * Each gameweek is tuple storing the points for each player on their team, **and the ID of the player**, captain, Gw total and Cum total
+
+
+## Plan for creating data
+* Game Information created by Mod after each game using admin functions
+* Player Information created by Mod after players feature in first game
+* Team Information created by User on signup + team submission
+* Mod vars setup on app creation
+
+## Plan for adding data
+* Game information doesn't need ammended
+* Player information automatically appended by game info creation
+* Team scores automatically calculated with game info adding.
+* Team members changed manually by user on Monday/Tuesday
+* Mod vars adjusted by admins during use
