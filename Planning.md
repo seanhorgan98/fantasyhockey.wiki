@@ -4,7 +4,7 @@
 link to rules page
 
 ## Storage
-link to storage page
+[Storage](https://github.com/seanhorgan98/fantasyhockey/wiki/Storage)
 
 ## Layout
 link to layout guide
