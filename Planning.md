@@ -10,7 +10,7 @@
 link to layout guide
 
 ## Functionality
-###Final
-link to full core functionality
-###1st Iteration
+### Final
+[Core Functionality](https://github.com/seanhorgan98/fantasyhockey/wiki/Functionality)
+### 1st Iteration
 link to 1st iteration plan
