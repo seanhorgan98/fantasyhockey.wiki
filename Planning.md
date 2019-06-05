@@ -12,6 +12,7 @@ link to layout guide
 ## Functionality
 ### Final
 [Core Functionality](https://github.com/seanhorgan98/fantasyhockey/wiki/Functionality)
+
 [Future Functionality](https://github.com/seanhorgan98/fantasyhockey/wiki/BonusFeatures)
 
 ### 1st Iteration
