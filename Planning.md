@@ -15,5 +15,5 @@ link to layout guide
 
 [Future Functionality](https://github.com/seanhorgan98/fantasyhockey/wiki/BonusFeatures)
 
-### 1st Iteration
-link to 1st iteration plan
+### Iterations
+[1st Iteration Targets](https://github.com/seanhorgan98/fantasyhockey/wiki/Iteration-1)
