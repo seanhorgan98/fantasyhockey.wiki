@@ -3,6 +3,7 @@
 **Deadline -- 28/06**
 
 ### Sean
+0. Create Wireframes for pages
 1. Login Page
 2. Transition to Fantasy page
 3. Manually enter dummy data for 8 players or popDatabase Script
