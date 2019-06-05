@@ -1,7 +1,7 @@
 # Overall plans for app design and rules
 
 ## Rules
-link to rules page
+[Gameplay Rules](https://github.com/seanhorgan98/fantasyhockey/wiki/Rules)
 
 ## Storage
 [Storage](https://github.com/seanhorgan98/fantasyhockey/wiki/Storage)
