@@ -4,7 +4,7 @@
 * Must sign up using facebook / google
 * Team must have a name to be valid
 * Team must feature 7 players, with at least 2 Def, Mid, Att
-* When team has all of above and positive or 0 budget, team added to league table
+* When team has all of above and positive or 0 budget, team added to league table, **Might need valid var for this**
 
 ### Transfer Rules
 * Teams have limited number of legal transfers
